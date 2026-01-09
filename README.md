@@ -137,9 +137,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-Your Name - [@your_twitter](https://twitter.com/your_twitter)
+Anudeep Gumpula - https://x.com/Anudeep63746731
 
-Project Link: [https://github.com/your-username/quantum-neural-network](https://github.com/your-username/quantum-neural-network)
+Project Link: https://github.com/AnudeepGumpula/quantum-neural-network
 
 ## ⭐ Star History
 
