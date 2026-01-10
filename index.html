@@ -24,6 +24,13 @@
     <div id="root"></div>
 
     <script type="text/babel">
+        // Suppress Tailwind CDN warning for development
+        const originalWarn = console.warn;
+        console.warn = (...args) => {
+            if (args[0]?.includes?.('cdn.tailwindcss.com')) return;
+            originalWarn.apply(console, args);
+        };
+
         const { useState, useEffect, useRef } = React;
         
         // Lucide Icon Components
